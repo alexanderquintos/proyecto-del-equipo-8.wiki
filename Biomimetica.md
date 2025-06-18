@@ -1,73 +1,13 @@
-<!DOCTYPE html>
+********<!DOCTYPE html>
 <html idioma="es">
-<cabeza>
-    <meta juego de caracteres="UTF-8">
-    <meta nombre="ventana gráfica"contenido="ancho=ancho del dispositivo, escala inicial=1.0">
-    <título>Biomimética: BIOLOGÍA</título>
-    <estilo>
-        cuerpo{
-            familia de fuentes:Arial,sin serifa;
-            margen: 0;
-            relleno: 0;
-            color de fondo: #f4f4f4;
-            color: #333;
-        }
-        encabezamiento{
-            color de fondo: #004d99;
-            color:blanco;
-            relleno: 15píxeles;
-            alineación de texto:centro;
-        }
-        principal{
-            relleno: 20píxeles;
-        }
-        .título de sección{
-            color: #004d99;
-            tamaño de fuente: 24píxeles;
-            margen inferior: 10píxeles;
-        }
-        .texto de contenido{
-            tamaño de fuente: 16píxeles;
-            altura de línea: 1.6;
-            margen inferior: 20píxeles;
-        }
-        .galería de imágenes{
-            mostrar:doblar;
-            justificar-contenido:espacio entre;
-            margen inferior: 20píxeles;
-        }
-        .galería de imágenes imagen{
-            ancho máximo: 18%;
-            radio del borde: 8píxeles;
-            sombra de caja: 0 2píxeles 8píxeles RGBA(0, 0, 0, 0.1);
-        }
-        .sección de dirección{
-            margen superior: 30píxeles;
-        }
-        .entrada de dirección{
-            ancho: 100%;
-            relleno: 10píxeles;
-            tamaño de fuente: 16píxeles;
-            margen superior: 10píxeles;
-            radio del borde: 5píxeles;
-            borde: 1píxelessólido#ccc;
-        }
-        pie de página{
-            alineación de texto:centro;
-            relleno: 10píxeles;
-            color de fondo: #333;
-            color:blanco;
-            posición:fijado;
-            ancho: 100%;
-            abajo: 0;
-        }
+<head>
     </estilo>
-</cabeza>
-<cuerpo>
+</head>
+<body>
 
-    <encabezamiento>
+    <title>
         <h1>Biomimética y Sensores Biomiméticos</h1>
-    </encabezamiento>
+    </title>
 
     <principal>
         <sección>
